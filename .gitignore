@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Personal session logs, transcripts & generated reports (never commit!)
+reports/
+logs/
+*.jsonl
+*.html
+.env
